@@ -1,0 +1,5 @@
+Na zavihku **Projects** najdeš [projekt Botanika](https://github.com/Bam3/Botanika/projects/1), organiziran v 3 stolpce kartic z nalogami (**To Do**, **In Progress** in **Done**). Ko začneš delati na eni od kartic, jo premakni v stolpec **In Progress**; ko zaključiš, jo premakni v stolpec **Done**.
+
+Če klikneš na katero od kartic, se odpre podroben pogled z natančnim opisom naloge. Na desni strani vmesnika je pod **Asignee** navedena oseba, odgovorna za izvedbo kartice. Nekatere kartice so že dodeljene, druge so še proste in si jih po dogovoru lahko dodeliš sam. Za dodatno razlago in pomoč v zvezi s kartico lahko napiši komentar.
+
+Priporočam, da se še vedno uporablja pair programming po pravilu _Če si assignan na kartico, razmišljaš; če nisi, tipkaš_. V primeru, da kartico v celoti implementiraš sam, jo pusti v stolpcu **In Progress**. Kodo pokaži/razloži partnerju in ko jo razume, naj jo on premakne v stolpec **Done**.
